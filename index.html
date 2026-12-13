@@ -3,166 +3,365 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Meridian Advocacia — Escritório de Advocacia em São Paulo</title>
-  <meta name="description" content="Meridian Advocacia: escritório de advocacia com atuação em direito civil, empresarial, trabalhista e tributário. Atendimento personalizado e resultados consistentes." />
-  <meta name="keywords" content="advogado, advocacia, direito civil, direito empresarial, São Paulo, Meridian" />
+  <title>Meridian Advocacia — Escritório de Advocacia Premium em São Paulo</title>
+  <meta name="description" content="Meridian Advocacia: escritório de advocacia premium com atuação em direito civil, empresarial, trabalhista, tributário e societário. Atendimento personalizado e resultados consistentes." />
+  <meta name="keywords" content="advogado, advocacia, escritório de advocacia, direito civil, direito empresarial, São Paulo, Meridian, direito tributário, direito trabalhista" />
   <meta name="author" content="Robert Gonçalves Batista" />
   <meta property="og:title" content="Meridian Advocacia" />
-  <meta property="og:description" content="Escritório de advocacia com atuação multidisciplinar." />
+  <meta property="og:description" content="Escritório de advocacia premium em São Paulo." />
   <meta property="og:type" content="website" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://meridianadvocacia.com.br/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;700&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
   <header class="nav">
     <nav class="nav__inner">
+      <div class="nav__left">
+        <a href="#" class="nav__brand">MERIDIAN<span class="brand-accent">.</span></a>
+      </div>
       <ul class="nav__links">
-        <li><a href="#areas">ÁREAS</a></li>
-        <li><a href="#equipe">EQUIPE</a></li>
+        <li><a href="#areas">ÁREAS DE ATUAÇÃO</a></li>
         <li><a href="#sobre">SOBRE</a></li>
+        <li><a href="#equipe">EQUIPE</a></li>
+        <li><a href="#casos">CASOS E SUCESSOS</a></li>
         <li><a href="#journal">JOURNAL</a></li>
       </ul>
-      <a href="#" class="nav__brand">MERIDIAN</a>
       <div class="nav__right">
-        <a href="#contato" class="nav__contact">CONTATO</a>
+        <a href="#contato" class="nav__contact btn-outline">CONTATO</a>
         <button class="nav__search" aria-label="Buscar">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5.5" stroke="#242429" stroke-width="1"/><line x1="11" y1="11" x2="14.5" y2="14.5" stroke="#242429" stroke-width="1"/></svg>
         </button>
+        <button class="nav__menu" aria-label="Abrir menu" aria-expanded="false">
+          <span class="line"></span><span class="line"></span><span class="line"></span>
+        </button>
       </div>
     </nav>
+    <div class="nav__overlay" id="navOverlay"></div>
   </header>
 
   <main>
-    <section class="hero">
-      <h1 class="hero__wordmark" aria-label="Meridian Advocacia">MERIDIAN</h1>
-      <p class="hero__sub">ADVOCACIA · SÃO PAULO · DESDE 2009</p>
-    </section>
-
-    <section class="intro" id="sobre">
-      <div class="container">
-        <h2 class="heading-lg reveal">Defesa com método, resultados com propósito.</h2>
-        <p class="body-para reveal">A Meridian Advocacia é um escritório multidisciplinar que combina rigor técnico e atendimento personalizado. Atuamos em direito civil, empresarial, trabalhista e tributário, com foco em soluções duradouras para pessoas e empresas.</p>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__content">
+        <div class="hero__badge">WRITTEN BY ROBERT GONÇALVES BATISTA</div>
+        <h1 class="hero__title">
+          <span class="hero__word">Defesa</span>
+          <span class="hero__word">com</span>
+          <span class="hero__word">método.</span>
+        </h1>
+        <p class="hero__desc">Escritório de advocacia premium em São Paulo. Atuamos com rigor técnico, discrição absoluta e estratégia jurídica sob medida para pessoas e empresas que buscam resultados consistentes.</p>
+        <div class="hero__cta">
+          <a href="#contato" class="btn btn-primary">AGENDAR CONSULTA</a>
+          <a href="#areas" class="btn btn-secondary">NOSSAS ÁREAS</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__number" data-target="15">0</span>
+            <span class="stat__label">Anos de atuação</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="300">0</span>
+            <span class="stat__label">Casos resolvidos</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-target="98">0</span>
+            <span class="stat__label">Taxa de sucesso</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__decor">
+        <div class="decor-line"></div>
+        <div class="decor-line"></div>
+        <div class="decor-line"></div>
+      </div>
+      <div class="hero__mouse">
+        <div class="mouse"></div>
+        <span>SCROLL</span>
       </div>
     </section>
 
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+      <div class="container">
+        <div class="sobre__grid">
+          <div class="sobre__text">
+            <span class="section__kicker">01 · SOBRE</span>
+            <h2 class="heading-lg">Mais que um escritório. Um parceiro estratégico.</h2>
+            <p class="body-para">Fundada em 2009, a Meridian Advocacia é reconhecida pela excelência técnica e pelo comprometimento com cada cliente. Nossa abordagem combina tradição jurídica com visão moderna, entregando soluções personalizadas e resultados mensuráveis.</p>
+            <p class="body-para">Contamos com uma equipe multidisciplinar de sócios e advogados especializados, prontos para atuar nas mais complexas demandas do direito civil, empresarial, trabalhista, tributário e societário.</p>
+            <ul class="benefits-list">
+              <li><span class="benefit-check">✓</span> Atendimento personalizado e direto com sócios</li>
+              <li><span class="benefit-check">✓</span> Estratégia jurídica sob medida para cada caso</li>
+              <li><span class="benefit-check">✓</span> Discrição absoluta e sigilo profissional</li>
+              <li><span class="benefit-check">✓</span> Acompanhamento integral do processo</li>
+            </ul>
+          </div>
+          <div class="sobre__visual">
+            <div class="image-wrap reveal-img">
+              <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80" alt="Escritório Meridian Advocacia" />
+              <div class="image-overlay"></div>
+            </div>
+            <div class="sobre__quote">
+              <span class="quote-mark">“</span>
+              “O Direito não se aplica apenas nos tribunais. Ele se constrói na estratégia, na discrição e na confiança entre advogado e cliente.”
+              <span class="quote-author">— Dr. Ricardo Meridian, Sócio Fundador</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Áreas de Atuação -->
     <section class="areas" id="areas">
       <div class="container">
         <div class="section-head">
-          <h2 class="heading-lg">Áreas de Atuação</h2>
-          <a href="#areas" class="view-all">VER TODAS ↗</a>
+          <span class="section__kicker">02 · ÁREAS DE ATUAÇÃO</span>
+          <h2 class="heading-lg">Especialização em cada frente do Direito.</h2>
         </div>
-        <div class="cards">
-          <article class="card card--featured reveal">
-            <div class="card__badge">• FEATURED</div>
-            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=80" alt="Direito empresarial" loading="lazy" />
-            <div class="card__meta">
-              <h3 class="card__title">Direito Empresarial</h3>
-              <span class="card__loc">SÃO PAULO · SP</span>
-              <span class="card__price">CONSULTA</span>
+        <div class="areas__grid">
+          <article class="area-card reveal">
+            <div class="area__badge">DIREITO EMPRESARIAL</div>
+            <div class="area__icon">🏛️</div>
+            <h3 class="area__title">Direito Empresarial</h3>
+            <p class="area__desc">Assessoria contratual, sociedades, fusões e aquisições, recuperação judicial e proteção de marcas e patentes.</p>
+            <a href="#contato" class="area__link">Saber mais →</a>
+          </article>
+          <article class="area-card reveal">
+            <div class="area__badge">DIREITO CIVIL</div>
+            <div class="area__icon">⚖️</div>
+            <h3 class="area__title">Direito Civil</h3>
+            <p class="area__desc">Responsabilidade civil, contratos, família, sucessões, inventários, locações e responsabilidade patrimonial.</p>
+            <a href="#contato" class="area__link">Saber mais →</a>
+          </article>
+          <article class="area-card reveal">
+            <div class="area__badge">DIREITO TRABALHISTA</div>
+            <div class="area__icon">💼</div>
+            <h3 class="area__title">Direito Trabalhista</h3>
+            <p class="area__desc">Consultoria preventiva, ações trabalhistas, acordos coletivos, demissões e defesa de empresas e empregados.</p>
+            <a href="#contato" class="area__link">Saber mais →</a>
+          </article>
+          <article class="area-card reveal">
+            <div class="area__badge">DIREITO TRIBUTÁRIO</div>
+            <div class="area__icon">📊</div>
+            <h3 class="area__title">Direito Tributário</h3>
+            <p class="area__desc">Planejamento tributário, recuperação de tributos, contencioso administrativo e judicial em esferas estadual e federal.</p>
+            <a href="#contato" class="area__link">Saber mais →</a>
+          </article>
+          <article class="area-card reveal">
+            <div class="area__badge">DIREITO SOCIETÁRIO</div>
+            <div class="area__icon">🤝</div>
+            <h3 class="area__title">Direito Societário</h3>
+            <p class="area__desc">Constituição de sociedades, alterações contratuais, dissoluções, governança corporativa e assessoria a conselhos.</p>
+            <a href="#contato" class="area__link">Saber mais →</a>
+          </article>
+          <article class="area-card reveal">
+            <div class="area__badge">CONTENCIOSO</div>
+            <div class="area__icon">📄</div>
+            <h3 class="area__title">Contencioso e Arbitragem</h3>
+            <p class="area__desc">Litígios de alta complexidade, arbitragem, mediação e defesa judicial em todas as instâncias do Poder Judiciário.</p>
+            <a href="#contato" class="area__link">Saber mais →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Casos e Sucessos -->
+    <section class="casos" id="casos">
+      <div class="casos__bg"></div>
+      <div class="container">
+        <div class="section-head">
+          <span class="section__kicker">03 · CASES</span>
+          <h2 class="heading-lg">Casos que marcam a diferença.</h2>
+        </div>
+        <div class="casos__grid">
+          <article class="caso-card reveal">
+            <div class="caso__image"></div>
+            <div class="caso__content">
+              <span class="caso__tag">Vitória</span>
+              <h3 class="caso__title">Recuperação de créditos tributários</h3>
+              <p class="caso__desc">Recuperamos R$ 4,2 milhões em tributos pagos indevidamente por uma empresa do setor de tecnologia, através de ação judicial estratégica.</p>
             </div>
           </article>
-          <article class="card reveal">
-            <div class="card__badge card__badge--new">• NEW</div>
-            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=800&q=80" alt="Direito civil" loading="lazy" />
-            <div class="card__meta">
-              <h3 class="card__title">Direito Civil</h3>
-              <span class="card__loc">SÃO PAULO · SP</span>
-              <span class="card__price">CONSULTA</span>
+          <article class="caso-card reveal">
+            <div class="caso__image"></div>
+            <div class="caso__content">
+              <span class="caso__tag">Acordo</span>
+              <h3 class="caso__title">Fusão de sociedades</h3>
+              <p class="caso__title">Assessoria completa na fusão de duas sociedades do agronegócio, com estruturação societária e tributária otimizada.</p>
             </div>
           </article>
-          <article class="card reveal">
-            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80" alt="Direito trabalhista" loading="lazy" />
-            <div class="card__meta">
-              <h3 class="card__title">Direito Trabalhista</h3>
-              <span class="card__loc">SÃO PAULO · SP</span>
-              <span class="card__price">CONSULTA</span>
-            </div>
-          </article>
-          <article class="card reveal">
-            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80" alt="Direito tributário" loading="lazy" />
-            <div class="card__meta">
-              <h3 class="card__title">Direito Tributário</h3>
-              <span class="card__loc">SÃO PAULO · SP</span>
-              <span class="card__price">CONSULTA</span>
+          <article class="caso-card reveal">
+            <div class="caso__image"></div>
+            <div class="caso__content">
+              <span class="caso__tag">Defesa</span>
+              <h3 class="caso__title">Responsabilidade civil</h3>
+              <p class="caso__desc">Defesa vitoriosa em ação de responsabilidade civil de alto valor, preservando o patrimônio de nosso cliente empresário.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Equipe -->
     <section class="team" id="equipe">
       <div class="container">
         <div class="section-head">
-          <h2 class="heading-lg">Nossa Equipe</h2>
-          <a href="#equipe" class="view-all">VER TODOS ↗</a>
+          <span class="section__kicker">04 · EQUIPE</span>
+          <h2 class="heading-lg">Liderança jurídica de excelência.</h2>
         </div>
         <div class="team-grid">
           <div class="team-card reveal">
-            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80" alt="Dr. Ricardo Meridian" />
-            <h3>Dr. Ricardo Meridian</h3>
-            <span class="team-role">SÓCIO FUNDADOR</span>
+            <div class="team__image-wrap">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80" alt="Dr. Ricardo Meridian" />
+              <div class="team__overlay"></div>
+            </div>
+            <h3 class="team__name">Dr. Ricardo Meridian</h3>
+            <span class="team__role">Sócio Fundador · Direito Empresarial</span>
+            <p class="team__bio">Mais de 15 anos de experiência em direito societário e contencioso empresarial de alta complexidade.</p>
           </div>
           <div class="team-card reveal">
-            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80" alt="Dra. Helena Costa" />
-            <h3>Dra. Helena Costa</h3>
-            <span class="team-role">SÓCIA · EMPRESARIAL</span>
+            <div class="team__image-wrap">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" alt="Dra. Helena Costa" />
+              <div class="team__overlay"></div>
+            </div>
+            <h3 class="team__name">Dra. Helena Costa</h3>
+            <span class="team__role">Sócia · Direito Tributário</span>
+            <p class="team__bio">Especialista em planejamento tributário e contencioso administrativo em esfera federal e estadual.</p>
           </div>
           <div class="team-card reveal">
-            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=80" alt="Dr. André Lima" />
-            <h3>Dr. André Lima</h3>
-            <span class="team-role">SÓCIO · TRABALHISTA</span>
+            <div class="team__image-wrap">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=800&q=80" alt="Dr. André Lima" />
+              <div class="team__overlay"></div>
+            </div>
+            <h3 class="team__name">Dr. André Lima</h3>
+            <span class="team__role">Sócio · Direito Trabalhista</span>
+            <p class="team__bio">Referência em consultoria trabalhista preventiva e defesa de empresas em ações de alta complexidade.</p>
+          </div>
+          <div class="team-card reveal">
+            <div class="team__image-wrap">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddba5286f0?w=800&q=80" alt="Dra. Mariana Souza" />
+              <div class="team__overlay"></div>
+            </div>
+            <h3 class="team__name">Dra. Mariana Souza</h3>
+            <span class="team__role">Advogada · Direito Civil</span>
+            <p class="team__bio">Especializada em direito civil, família e sucessões, com atendimento humanizado e estratégico.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Journal -->
     <section class="journal" id="journal">
       <div class="container">
         <div class="section-head">
-          <h2 class="heading-lg">Journal</h2>
-          <a href="#journal" class="view-all">VER TODOS ↗</a>
+          <span class="section__kicker">05 · JOURNAL</span>
+          <h2 class="heading-lg">Visão jurídica sobre o mercado.</h2>
         </div>
-        <article class="journal-item reveal">
-          <span class="journal-date">12 · DEZ · 2026</span>
-          <h3>Reforma trabalhista: o que muda para as empresas em 2027</h3>
-          <p>Análise das principais alterações e seus impactos na gestão de pessoas.</p>
-        </article>
-        <article class="journal-item reveal">
-          <span class="journal-date">03 · NOV · 2026</span>
-          <h3>Planejamento sucessório: protegendo o patrimônio familiar</h3>
-          <p>Estratégias jurídicas para transmissão segura de bens entre gerações.</p>
-        </article>
+        <div class="journal__grid">
+          <article class="journal-card reveal">
+            <span class="journal__date">12 · DEZ · 2026</span>
+            <h3 class="journal__title">Reforma trabalhista: o que muda para as empresas em 2027</h3>
+            <p class="journal__desc">Análise das principais alterações e seus impactos na gestão de pessoas e contratações.</p>
+            <a href="#" class="journal__link">Ler artigo →</a>
+          </article>
+          <article class="journal-card reveal">
+            <span class="journal__date">03 · NOV · 2026</span>
+            <h3 class="journal__title">Planejamento sucessório: protegendo o patrimônio familiar</h3>
+            <p class="journal__desc">Estratégias jurídicas para transmissão segura de bens entre gerações.</p>
+            <a href="#" class="journal__link">Ler artigo →</a>
+          </article>
+          <article class="journal-card reveal">
+            <span class="journal__date">15 · OUT · 2026</span>
+            <h3 class="journal__title">Recuperação de créditos tributários: passo a passo</h3>
+            <p class="journal__desc">Como empresas podem reverter tributos pagos indevidamente através do contencioso administrativo.</p>
+            <a href="#" class="journal__link">Ler artigo →</a>
+          </article>
+        </div>
       </div>
     </section>
 
+    <!-- Contato -->
     <section class="contact" id="contato">
+      <div class="contact__bg"></div>
       <div class="container">
-        <h2 class="heading-lg reveal">Vamos conversar.</h2>
-        <p class="body-para reveal">Agende uma consulta inicial sem compromisso. Nossa equipe está pronta para ouvir seu caso.</p>
-        <form class="contact-form reveal" onsubmit="event.preventDefault(); alert('Mensagem enviada. Retornaremos em breve.');">
-          <input type="text" placeholder="NOME" required />
-          <input type="email" placeholder="E-MAIL" required />
-          <textarea placeholder="MENSAGEM" rows="4" required></textarea>
-          <button type="submit" class="btn">ENVIAR ↗</button>
-        </form>
+        <div class="contact__grid">
+          <div class="contact__info">
+            <span class="section__kicker">06 · CONTATO</span>
+            <h2 class="heading-lg">Vamos conversar sobre seu caso.</h2>
+            <p class="body-para">Agende uma consulta inicial sem compromisso. Nossa equipe está pronta para ouvir sua demanda e traçar a melhor estratégia jurídica.</p>
+            <div class="contact__details">
+              <div class="contact__item">
+                <span class="contact__label">Endereço</span>
+                <span class="contact__value">Av. Paulista, 1000 · 15º andar · São Paulo · SP</span>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">Telefone</span>
+                <span class="contact__value">+55 (11) 3090-4500</span>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">E-mail</span>
+                <span class="contact__value">contato@meridianadvocacia.com.br</span>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">Horário</span>
+                <span class="contact__value">Seg a Sex, 09h às 18h</span>
+              </div>
+            </div>
+            <div class="contact__social">
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Instagram">Instagram</a>
+            </div>
+          </div>
+          <div class="contact__form-wrap">
+            <form class="contact-form" id="contactForm">
+              <div class="form__row">
+                <input type="text" name="nome" placeholder="NOME COMPLETO" required />
+                <input type="email" name="email" placeholder="E-MAIL" required />
+              </div>
+              <textarea name="mensagem" placeholder="CONTE-NOS SOBRE SEU CASO" rows="5" required></textarea>
+              <button type="submit" class="btn btn-primary">ENVIAR MENSAGEM →</button>
+              <div class="form__success" id="formSuccess">Mensagem enviada com sucesso. Retornaremos em breve.</div>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer__inner">
-      <span>MERIDIAN ADVOCACIA · SÃO PAULO</span>
-      <span>© 2026 · TODOS OS DIREITOS RESERVADOS</span>
-      <span>DESENVOLVIDO POR ROBERT GONÇALVES BATISTA</span>
+      <div class="footer__brand">
+        <span class="footer__logo">MERIDIAN<span class="brand-accent">.</span></span>
+        <span class="footer__tagline">Advocacia com método, resultados com propósito.</span>
+      </div>
+      <div class="footer__nav">
+        <a href="#areas">Áreas de Atuação</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#casos">Cases</a>
+        <a href="#journal">Journal</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer__bottom">
+        <span>MERIDIAN ADVOCACIA · SÃO PAULO · SP</span>
+        <span>© 2026 · TODOS OS DIREITOS RESERVADOS</span>
+        <span>DESENVOLVIDO POR ROBERT GONÇALVES BATISTA</span>
+      </div>
     </div>
   </footer>
 
   <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
 
-  <script src="js/main.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
